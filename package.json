@@ -1,0 +1,44 @@
+{
+  "name": "claude-project-manager",
+  "version": "1.0.0",
+  "description": "Turn Claude Code into an autonomous project manager. Zero-code project management with persistent memory, auto-updating docs, and full task tracking.",
+  "keywords": [
+    "claude",
+    "claude-code",
+    "project-manager",
+    "ai",
+    "agent",
+    "autonomous",
+    "coding-agent",
+    "claude-md",
+    "anthropic"
+  ],
+  "author": "Blox Labs",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mehrang0/claude-project-manager"
+  },
+  "type": "module",
+  "bin": {
+    "claude-project-manager": "./dist/cli.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "commander": "^13.1.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0",
+    "@types/node": "^22.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

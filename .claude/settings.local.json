@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(export PATH=\"/opt/homebrew/bin:$PATH\")",
+      "Bash(npm view:*)",
+      "Bash(npx tsc)",
+      "Bash(node dist/cli.js:*)"
+    ]
+  }
+}
